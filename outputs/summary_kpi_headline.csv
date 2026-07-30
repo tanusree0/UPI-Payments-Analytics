@@ -1,0 +1,11 @@
+kpi,value
+total_transactions,25000
+total_value_inr,105057444.22
+overall_success_rate_pct,95.11
+overall_failure_rate_pct,4.1
+avg_ticket_size_inr,4202.3
+peak_hour,20
+top_state,Maharashtra
+top_bank,State Bank of India
+top_psp_app,PhonePe
+avg_response_time_ms,1429.0

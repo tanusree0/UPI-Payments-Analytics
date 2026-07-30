@@ -1,0 +1,9 @@
+failure_reason,count
+Insufficient Balance,205
+Bank Server Down,170
+Incorrect UPI PIN,158
+Transaction Timeout,139
+Daily Limit Exceeded,121
+PSP Technical Error,94
+Invalid VPA,89
+NPCI Switch Error,48
